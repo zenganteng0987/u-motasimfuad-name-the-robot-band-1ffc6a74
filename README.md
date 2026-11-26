@@ -1,0 +1,3 @@
+[![make.fun LIVE](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74)
+# u-motasimfuad-name-the-robot-band-1ffc6a74
+[![Rank](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74/zenganteng0987/u-motasimfuad-name-the-robot-band-1ffc6a74/rank.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74) [![Reward](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74/zenganteng0987/u-motasimfuad-name-the-robot-band-1ffc6a74/reward.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74)
